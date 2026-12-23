@@ -1,3 +1,21 @@
+## Ontology for Biomedical Investigations · Independent study guide
+
+[Open Ontology for Biomedical Investigations in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#obi-investigations) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/obi/) · [Publisher resource](https://github.com/obi-ontology/obi)
+
+Model the assay, specimen and output separately. Inspect the project’s OntoFox outputs to see which external concepts support an investigation.
+
+```mermaid
+flowchart LR
+    A["Assay"] -->|"uses"| B["Specimen"]
+    B -->|"collected from"| C["Organism"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [obi-ontology/obi](https://github.com/obi-ontology/obi) at [`954ec6ab81`](https://github.com/obi-ontology/obi/commit/954ec6ab81015db25e1bd756d18ec3fa6a8fd534). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 # Ontology for Biomedical Investigations
 
 [![GitHub Actions](https://github.com/obi-ontology/obi/actions/workflows/obi-test.yml/badge.svg)](https://github.com/obi-ontology/obi/actions/workflows/obi-test.yml)
