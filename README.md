@@ -28,7 +28,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This Thompson Axiomata fork follows [obi-ontology/obi](https://github.com/obi-ontology/obi) at [`954ec6ab81`](https://github.com/obi-ontology/obi/commit/954ec6ab81015db25e1bd756d18ec3fa6a8fd534). The diagram and links are independent additions by Brent Alexander Thompson, [Thompson Axiomata LLC](https://thompsonaxiomata.com/). [Explore the Atlas](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [obi-ontology/obi](https://github.com/obi-ontology/obi) at [`954ec6ab81`](https://github.com/obi-ontology/obi/commit/954ec6ab81015db25e1bd756d18ec3fa6a8fd534). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 <p><img src="https://raw.githubusercontent.com/thompson-axiomata/obi/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=obi">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=obi">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=obi">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=obi">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=obi">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=obi">Book a call</a></p>
 

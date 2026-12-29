@@ -3,7 +3,7 @@
 
 ![Architecture map](ontology-map.svg)
 
-Arrows come from the ontology's own axioms, so the map shows what the files say. Source: OBI v2026-11-03.
+Arrows come from the ontology's own axioms, so the map shows what the files say. Source: OBI v2026-11-03. Counts include terms imported from other ontologies.
 
 ## Load it
 
