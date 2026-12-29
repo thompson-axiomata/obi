@@ -1,8 +1,12 @@
-## Ontology for Biomedical Investigations · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Ontology for Biomedical Investigations · Independent study guide
 
 [Explore Ontology for Biomedical Investigations in WebVOWL](https://webvowl.thompsonaxiomata.com/#obi-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#obi-investigations) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/obi/) · [Publisher resource](https://github.com/obi-ontology/obi)
 
 v2026-11-03 · 2026-11-18 · OBI Consortium. Full obi.owl distribution with embedded terms from related ontologies. [Publisher download](https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Ontology for Biomedical Investigations (OBI) architecture: top level, reused ontologies, domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/obi/"><img src="https://raw.githubusercontent.com/thompson-axiomata/obi/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Ontology for Biomedical Investigations, 32 of its best-connected classes"></a></p>
 
