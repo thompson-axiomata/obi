@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1424" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
+<title id="t">Ontology for Biomedical Investigations (OBI) architecture</title>
+<desc id="d">Top level: Core biology (COB), Basic Formal Ontology; Reused ontologies: Gene Ontology, Uberon anatomy, ChEBI chemicals, PATO qualities, Information artifacts (IAO), NCBI Taxonomy; Domain: assay, measurement device, data transformation, specimen, material separation device, study design, container, environmental control device</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Ontology for Biomedical Investigations (OBI)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Assays, materials, data and the investigations that use them</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">5,256 classes · 83 properties</text>
+<g transform="translate(1648.0 36)"><path fill="#008881" d="M32 5 2 56.96 32 39.64Z"/><path fill="#0c2946" d="M32 5 62 56.96 32 39.64Z"/><path fill="#23617a" d="M2 56.96 62 56.96 32 39.64Z"/></g>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Core biology (COB) and BFO</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">classes</text>
+<rect x="24" y="409.0" width="1710.0" height="410.0" rx="16" fill="#e6f0f4"/><rect x="24" y="409.0" width="6" height="410.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="443.0" font-size="18" fill="#23617a" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="466.0" font-size="13" fill="#4c5d69" font-weight="400">Terms imported from other</text>
+<text x="46.0" y="484.0" font-size="13" fill="#4c5d69" font-weight="400">OBO projects</text>
+<rect x="24" y="925.0" width="1710.0" height="385.0" rx="16" fill="#e2f3f1"/><rect x="24" y="925.0" width="6" height="385.0" rx="3" fill="#008881"/>
+<text x="46.0" y="959.0" font-size="18" fill="#008881" font-weight="700">Domain</text>
+<text x="46.0" y="982.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches defined here</text>
+<path d="M809.0 308.0L809.0 389.8Q809.0 398.8 818.0 398.8L1184.0 398.8Q1193.0 398.8 1193.0 389.8L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1366.0 429.0L1366.0 377.5Q1366.0 368.5 1357.0 368.5L1202.0 368.5Q1193.0 368.5 1193.0 359.5L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1000.0 429.0L1000.0 377.5Q1000.0 368.5 1009.0 368.5L1184.0 368.5Q1193.0 368.5 1193.0 359.5L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M634.0 429.0L634.0 347.2Q634.0 338.2 643.0 338.2L764.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M634.0 687.0L634.0 637.6Q634.0 628.6 643.0 628.6L800.0 628.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1000.0 687.0L1000.0 637.6Q1000.0 628.6 991.0 628.6L818.0 628.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 945.0L817.0 919.8Q817.0 915.8 813.0 915.8L813.0 915.8Q809.0 915.8 809.0 911.8L809.0 637.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 945.0L451.0 924.8Q451.0 915.8 460.0 915.8L800.0 915.8Q809.0 915.8 809.0 906.8L809.0 637.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1531.0 945.0L1531.0 924.8Q1531.0 915.8 1522.0 915.8L818.0 915.8Q809.0 915.8 809.0 906.8L809.0 637.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1219.0 945.0L1219.0 866.4Q1219.0 857.4 1210.0 857.4L1184.0 857.4Q1175.0 857.4 1175.0 848.4L1175.0 377.5Q1175.0 368.5 1184.0 368.5L1184.0 368.5Q1193.0 368.5 1193.0 359.5L1193.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M469.0 1178.0L469.0 1156.8Q469.0 1147.8 478.0 1147.8L617.0 1147.8Q626.0 1147.8 626.0 1138.8L626.0 924.8Q626.0 915.8 635.0 915.8L800.0 915.8Q809.0 915.8 809.0 906.8L809.0 637.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 1178.0L1549.0 1096.2Q1549.0 1087.2 1540.0 1087.2L1367.0 1087.2Q1358.0 1087.2 1358.0 1078.2L1358.0 837.2Q1358.0 828.2 1349.0 828.2L1349.0 828.2Q1340.0 828.2 1340.0 819.2L1340.0 799.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M835.0 1178.0L835.0 1156.8Q835.0 1147.8 826.0 1147.8L635.0 1147.8Q626.0 1147.8 626.0 1138.8L626.0 924.8Q626.0 915.8 635.0 915.8L800.0 915.8Q809.0 915.8 809.0 906.8L809.0 637.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1183.0 1178.0L1183.0 1156.8Q1183.0 1147.8 1174.0 1147.8L635.0 1147.8Q626.0 1147.8 626.0 1138.8L626.0 924.8Q626.0 915.8 635.0 915.8L800.0 915.8Q809.0 915.8 809.0 906.8L809.0 637.6Q809.0 628.6 809.0 619.6L809.0 347.2Q809.0 338.2 800.0 338.2L782.0 338.2Q773.0 338.2 773.0 329.2L773.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M809.0 1057.0L809.0 1078.2Q809.0 1087.2 818.0 1087.2L1166.0 1087.2Q1175.0 1087.2 1175.0 1078.2L1175.0 1057.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M809.0 1057.0L809.0 1078.2Q809.0 1087.2 818.0 1087.2L1166.0 1087.2Q1175.0 1087.2 1175.0 1078.2L1175.0 1057.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M781.0 945.0L781.0 837.2Q781.0 828.2 790.0 828.2L811.0 828.2Q820.0 828.2 820.0 819.2L820.0 608.4Q820.0 599.4 811.0 599.4L617.0 599.4Q608.0 599.4 608.0 590.4L608.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M781.0 945.0L781.0 837.2Q781.0 828.2 790.0 828.2L811.0 828.2Q820.0 828.2 820.0 819.2L820.0 608.4Q820.0 599.4 811.0 599.4L617.0 599.4Q608.0 599.4 608.0 590.4L608.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M853.0 945.0L853.0 895.6Q853.0 886.6 862.0 886.6L1177.0 886.6Q1186.0 886.6 1186.0 877.6L1186.0 347.2Q1186.0 338.2 1177.0 338.2L1166.0 338.2Q1157.0 338.2 1157.0 329.2L1157.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M853.0 945.0L853.0 895.6Q853.0 886.6 862.0 886.6L1177.0 886.6Q1186.0 886.6 1186.0 877.6L1186.0 347.2Q1186.0 338.2 1177.0 338.2L1166.0 338.2Q1157.0 338.2 1157.0 329.2L1157.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1183.0 945.0L1183.0 837.2Q1183.0 828.2 1174.0 828.2L1173.0 828.2Q1164.0 828.2 1164.0 819.2L1164.0 579.2Q1164.0 570.2 1155.0 570.2L1001.0 570.2Q992.0 570.2 992.0 561.2L992.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1183.0 945.0L1183.0 837.2Q1183.0 828.2 1174.0 828.2L1173.0 828.2Q1164.0 828.2 1164.0 819.2L1164.0 579.2Q1164.0 570.2 1155.0 570.2L1001.0 570.2Q992.0 570.2 992.0 561.2L992.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1567.0 945.0L1567.0 837.2Q1567.0 828.2 1558.0 828.2L1385.0 828.2Q1376.0 828.2 1376.0 819.2L1376.0 799.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1567.0 945.0L1567.0 837.2Q1567.0 828.2 1558.0 828.2L1385.0 828.2Q1376.0 828.2 1376.0 819.2L1376.0 799.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M433.0 1057.0L433.0 1078.2Q433.0 1087.2 433.0 1096.2L433.0 1178.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M433.0 1057.0L433.0 1078.2Q433.0 1087.2 433.0 1096.2L433.0 1178.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1147.0 945.0L1147.0 866.4Q1147.0 857.4 1138.0 857.4L807.0 857.4Q798.0 857.4 798.0 848.4L798.0 579.2Q798.0 570.2 789.0 570.2L653.0 570.2Q644.0 570.2 644.0 561.2L644.0 541.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1147.0 945.0L1147.0 866.4Q1147.0 857.4 1138.0 857.4L807.0 857.4Q798.0 857.4 798.0 848.4L798.0 579.2Q798.0 570.2 789.0 570.2L653.0 570.2Q644.0 570.2 644.0 561.2L644.0 541.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M461.0 1057.0L461.0 1108.5Q461.0 1117.5 470.0 1117.5L790.0 1117.5Q799.0 1117.5 799.0 1126.5L799.0 1178.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M461.0 1057.0L461.0 1108.5Q461.0 1117.5 470.0 1117.5L790.0 1117.5Q799.0 1117.5 799.0 1126.5L799.0 1178.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1366.0 687.0L1366.0 666.8Q1366.0 657.8 1357.0 657.8L829.0 657.8Q820.0 657.8 820.0 648.8L820.0 347.2Q820.0 338.2 829.0 338.2L836.0 338.2Q845.0 338.2 845.0 329.2L845.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1366.0 687.0L1366.0 666.8Q1366.0 657.8 1357.0 657.8L829.0 657.8Q820.0 657.8 820.0 648.8L820.0 347.2Q820.0 338.2 829.0 338.2L836.0 338.2Q845.0 338.2 845.0 329.2L845.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="918.5" y="1076.2" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="992.0" y="1091.8" font-size="13" fill="#8a4315" text-anchor="middle">has specified input</text>
+<rect x="640.5" y="588.4" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="714.0" y="603.9" font-size="13" fill="#8a4315" text-anchor="middle">has specified input</text>
+<rect x="983.9" y="875.6" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1019.5" y="891.1" font-size="13" fill="#8a4315" text-anchor="middle">realizes</text>
+<rect x="1028.6" y="559.2" width="98.8" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1078.0" y="574.7" font-size="13" fill="#8a4315" text-anchor="middle">derives from</text>
+<rect x="1398.0" y="817.2" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1471.5" y="832.7" font-size="13" fill="#8a4315" text-anchor="middle">has specified input</text>
+<rect x="397.4" y="1076.2" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="433.0" y="1091.8" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="933.5" y="846.4" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="972.5" y="861.9" font-size="13" fill="#8a4315" text-anchor="middle">has grain</text>
+<rect x="594.4" y="1106.5" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="630.0" y="1122.0" font-size="13" fill="#8a4315" text-anchor="middle">has part</text>
+<rect x="1057.4" y="646.8" width="71.2" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1093.0" y="662.3" font-size="13" fill="#8a4315" text-anchor="middle">is about</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Core biology (COB)</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >organism</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >molecule</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >processed material entity</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Basic Formal Ontology</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">8</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >material entity</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >process</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >realizable entity</text>
+<rect x="1240.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Gene Ontology</text>
+<text x="1464.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">233</text>
+<text x="1252.0" y="483.0" font-size="13.5" fill="#19242d" >biological process</text>
+<text x="1252.0" y="504.0" font-size="13.5" fill="#19242d" >gene product or complex activity</text>
+<text x="1252.0" y="525.0" font-size="13.5" fill="#19242d" >cellular component</text>
+<rect x="874.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="452.0" font-size="15" fill="#fff" font-weight="700">Uberon anatomy</text>
+<text x="1098.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">150</text>
+<text x="886.0" y="483.0" font-size="13.5" fill="#19242d" >anatomical entity</text>
+<text x="886.0" y="504.0" font-size="13.5" fill="#19242d" >life cycle stage</text>
+<rect x="508.0" y="429.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 439.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="452.0" font-size="15" fill="#fff" font-weight="700">ChEBI chemicals</text>
+<text x="732.0" y="452.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">128</text>
+<text x="520.0" y="483.0" font-size="13.5" fill="#19242d" >glucose</text>
+<text x="520.0" y="504.0" font-size="13.5" fill="#19242d" >calcium cation</text>
+<text x="520.0" y="525.0" font-size="13.5" fill="#19242d" >sodium(1+)</text>
+<rect x="508.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M508.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="520.0" y="710.0" font-size="15" fill="#fff" font-weight="700">PATO qualities</text>
+<text x="732.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">92</text>
+<text x="520.0" y="741.0" font-size="13.5" fill="#19242d" >quality</text>
+<text x="520.0" y="762.0" font-size="13.5" fill="#19242d" >electric charge</text>
+<rect x="1240.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1240.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1252.0" y="710.0" font-size="13" fill="#fff" font-weight="700">Information artifacts (IAO)</text>
+<text x="1464.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">73</text>
+<text x="1252.0" y="741.0" font-size="13.5" fill="#19242d" >information content entity</text>
+<text x="1252.0" y="762.0" font-size="13.5" fill="#19242d" >assigning a centrally registered…</text>
+<text x="1252.0" y="783.0" font-size="13.5" fill="#19242d" >documenting</text>
+<rect x="874.0" y="687.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M874.0 697.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="886.0" y="710.0" font-size="15" fill="#fff" font-weight="700">NCBI Taxonomy</text>
+<text x="1098.0" y="710.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">57</text>
+<text x="886.0" y="741.0" font-size="13.5" fill="#19242d" >Eukaryota</text>
+<text x="886.0" y="762.0" font-size="13.5" fill="#19242d" >Viruses</text>
+<text x="886.0" y="783.0" font-size="13.5" fill="#19242d" >Bacteria</text>
+<rect x="691.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Assay</text>
+<text x="915.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">1,885</text>
+<text x="703.0" y="999.0" font-size="13.5" fill="#19242d" >analyte assay</text>
+<text x="703.0" y="1020.0" font-size="13.5" fill="#19242d" >immune epitope assay</text>
+<text x="703.0" y="1041.0" font-size="13.5" fill="#19242d" >detection technique</text>
+<rect x="325.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Measurement device</text>
+<text x="549.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">199</text>
+<text x="337.0" y="999.0" font-size="13.5" fill="#19242d" >DNA sequencer</text>
+<text x="337.0" y="1020.0" font-size="13.5" fill="#19242d" >cytometer</text>
+<text x="337.0" y="1041.0" font-size="13.5" fill="#19242d" >NMR instrument</text>
+<rect x="1423.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Data transformation</text>
+<text x="1647.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">197</text>
+<text x="1435.0" y="999.0" font-size="13.5" fill="#19242d" >normalization data transformation</text>
+<text x="1435.0" y="1020.0" font-size="13.5" fill="#19242d" >class discovery data transformat…</text>
+<text x="1435.0" y="1041.0" font-size="13.5" fill="#19242d" >network analysis</text>
+<rect x="1057.0" y="945.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 955.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="968.0" font-size="15" fill="#fff" font-weight="700">Specimen</text>
+<text x="1281.0" y="968.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">155</text>
+<text x="1069.0" y="999.0" font-size="13.5" fill="#19242d" >specimen from organism</text>
+<text x="1069.0" y="1020.0" font-size="13.5" fill="#19242d" >nucleic acid extract</text>
+<text x="1069.0" y="1041.0" font-size="13.5" fill="#19242d" >swab specimen</text>
+<rect x="325.0" y="1178.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 1188.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="1201.0" font-size="13" fill="#fff" font-weight="700">Material separation device</text>
+<text x="549.0" y="1201.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">96</text>
+<text x="337.0" y="1232.0" font-size="13.5" fill="#19242d" >chromatography column</text>
+<text x="337.0" y="1253.0" font-size="13.5" fill="#19242d" >flow cytometer sorter</text>
+<text x="337.0" y="1274.0" font-size="13.5" fill="#19242d" >chromatography instrument</text>
+<rect x="1423.0" y="1178.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 1188.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="1201.0" font-size="15" fill="#fff" font-weight="700">Study design</text>
+<text x="1647.0" y="1201.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">101</text>
+<text x="1435.0" y="1232.0" font-size="13.5" fill="#19242d" >intervention design</text>
+<text x="1435.0" y="1253.0" font-size="13.5" fill="#19242d" >molecular interaction identifica…</text>
+<text x="1435.0" y="1274.0" font-size="13.5" fill="#19242d" >observation design</text>
+<rect x="691.0" y="1178.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 1188.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="1201.0" font-size="15" fill="#fff" font-weight="700">Container</text>
+<text x="915.0" y="1201.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">20</text>
+<text x="703.0" y="1232.0" font-size="13.5" fill="#19242d" >flow cell</text>
+<text x="703.0" y="1253.0" font-size="13.5" fill="#19242d" >photomultiplier tube</text>
+<text x="703.0" y="1274.0" font-size="13.5" fill="#19242d" >vial</text>
+<rect x="1057.0" y="1178.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 1188.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="1201.0" font-size="13" fill="#fff" font-weight="700">Environmental control devi…</text>
+<text x="1281.0" y="1201.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">73</text>
+<text x="1069.0" y="1232.0" font-size="13.5" fill="#19242d" >container with environmental con…</text>
+<text x="1069.0" y="1253.0" font-size="13.5" fill="#19242d" >cryostat</text>
+<text x="1069.0" y="1274.0" font-size="13.5" fill="#19242d" >autoclave</text>
+<text x="46.0" y="1348.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1344.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1348.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1344.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1348.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1348.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1368.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1396.0" font-size="13" fill="#4c5d69" >Source: OBI v2026-11-03</text>
+<text x="1712.0" y="1396.0" font-size="13" fill="#4c5d69" text-anchor="end">Figure by Brent Alexander Thompson · Thompson Axiomata LLC · thompsonaxiomata.com/atlas</text>
+</svg>
