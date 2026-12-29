@@ -1,6 +1,6 @@
 ## Ontology for Biomedical Investigations · Independent study guide
 
-[Explore Ontology for Biomedical Investigations in WebVOWL](https://webvowl.thompsonaxiomata.com/#obi-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#obi-investigations) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/obi/) · [Publisher resource](https://github.com/obi-ontology/obi)
+[Explore Ontology for Biomedical Investigations in WebVOWL](https://webvowl.thompsonaxiomata.com/#obi-official) · [Educational extract](https://webvowl.thompsonaxiomata.com/#obi-investigations) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/obi/) · [Publisher resource](https://github.com/obi-ontology/obi) · [Official documentation](https://obi-ontology.org/docs/)
 
 v2026-11-03 · 2026-11-18 · OBI Consortium. Full obi.owl distribution with embedded terms from related ontologies. [Publisher download](https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
