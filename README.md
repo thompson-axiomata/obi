@@ -4,6 +4,16 @@
 
 v2026-11-03 · 2026-11-18 · OBI Consortium. Full obi.owl distribution with embedded terms from related ontologies. [Publisher download](https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/obi.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
+<p align="center"><a href="https://thompson-axiomata.github.io/obi/"><img src="https://raw.githubusercontent.com/thompson-axiomata/obi/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Ontology for Biomedical Investigations, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/obi/) · 4,296 classes, 34 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/obi.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/obi> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/obi/> |
+| **License** | [CC BY 4.0](https://obofoundry.org/ontology/obi.html) |
+
 Model the assay, specimen and output separately. Inspect the project’s OntoFox outputs to see which external concepts support an investigation.
 
 ```mermaid
@@ -15,6 +25,8 @@ flowchart LR
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
 This Thompson Axiomata fork follows [obi-ontology/obi](https://github.com/obi-ontology/obi) at [`954ec6ab81`](https://github.com/obi-ontology/obi/commit/954ec6ab81015db25e1bd756d18ec3fa6a8fd534). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/obi/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=obi">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=obi">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=obi">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=obi">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=obi">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=obi">Book a call</a></p>
 
 ---
 
