@@ -10,6 +10,8 @@ The Ontology for Biomedical Investigations (OBI) helps you communicate clearly a
 
 This is the developer repository for OBI. You can download the most up-to-date OBI products [here](http://obofoundry.org/ontology/obi.html) and learn more about OBI through [our documentation](http://obi-ontology.org/docs/).
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # Editing
 
 Our ontology terms come in three groups. Depending on what type of term you want to edit or add, you have to go through different routes:
